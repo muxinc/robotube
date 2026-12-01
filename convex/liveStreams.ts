@@ -1,6 +1,6 @@
 "use node";
 
-import Mux from "@mux/mux-node";
+import Mux from "@mux/ts";
 import { StreamOutput, StreamProtocol } from "@livekit/protocol";
 import { getAuthUserId } from "@convex-dev/auth/server";
 import { AccessToken, EgressClient, RoomServiceClient } from "livekit-server-sdk";

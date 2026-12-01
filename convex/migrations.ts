@@ -1,6 +1,6 @@
 "use node";
 
-import Mux from "@mux/mux-node";
+import Mux from "@mux/ts";
 import { action } from "./_generated/server";
 import { api, components, internal } from "./_generated/api";
 import { v } from "convex/values";

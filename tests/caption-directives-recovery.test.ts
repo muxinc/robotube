@@ -6,7 +6,7 @@ import { getFunctionName } from "convex/server";
 import { after, test } from "node:test";
 
 const hooks = registerHooks({ resolve(specifier, context, next) {
-  if (specifier === "@mux/mux-node") return { url: 'data:text/javascript,export default class Mux { webhooks = { unwrap: raw => JSON.parse(raw) }; video = { assets: { retrieve: async () => { if (globalThis.__recoveryRetrieveError) throw new Error("temporary SDK asset retrieval failure"); return globalThis.__recoveryAsset; }, list: async function* () { yield globalThis.__recoveryAsset; } } }; }', shortCircuit: true };
+  if (specifier === "@mux/ts") return { url: 'data:text/javascript,export default class Mux { webhooks = { unwrap: raw => JSON.parse(raw) }; video = { assets: { retrieve: async () => { if (globalThis.__recoveryRetrieveError) throw new Error("temporary SDK asset retrieval failure"); return globalThis.__recoveryAsset; }, list: async function* () { yield globalThis.__recoveryAsset; } } }; }', shortCircuit: true };
   if (specifier.startsWith(".") && context.parentURL?.includes("/convex/")) {
     for (const ext of [".ts", ".js"]) {
       const url = new URL(specifier + ext, context.parentURL);
