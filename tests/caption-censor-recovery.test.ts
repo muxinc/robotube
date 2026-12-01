@@ -4,7 +4,7 @@ import { registerHooks } from "node:module";
 import { after, test } from "node:test";
 import { URL } from "node:url";
 import { getFunctionName } from "convex/server";
-import { Assets } from "@mux/mux-node/resources/video/assets";
+import { Assets } from "@mux/ts/resources/video/assets";
 import { blocksCaptionEditing, canRecoverCaptionCensor, deleteReplacedSource } from "../convex/captionEditingWorkflow.ts";
 
 const hooks = registerHooks({ resolve(specifier, context, nextResolve) {

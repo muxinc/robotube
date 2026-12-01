@@ -2,7 +2,7 @@
 
 import { randomUUID } from "node:crypto";
 
-import Mux from "@mux/mux-node";
+import Mux from "@mux/ts";
 import { getAuthUserId } from "@convex-dev/auth/server";
 import { v } from "convex/values";
 

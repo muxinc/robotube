@@ -8,7 +8,7 @@ import { buildCaptionDirectiveDefinition, selectCaptionDirectiveId } from "../co
 import { parseCaptionDirectiveRunId } from "../convex/captionDirectivesMuxAdapter.ts";
 
 const hooks = registerHooks({ resolve(specifier, context, next) {
-  if (specifier === "@mux/mux-node") return { url: 'data:text/javascript,export default class Mux { video = { assets: { retrieve: async () => globalThis.__directiveTestAsset }, uploads: { create: async (args) => { globalThis.__directiveTestUpload = args; return { id: "upload", url: "https://example.test/upload", status: "waiting" }; } } }; }', shortCircuit: true };
+  if (specifier === "@mux/ts") return { url: 'data:text/javascript,export default class Mux { video = { assets: { retrieve: async () => globalThis.__directiveTestAsset }, uploads: { create: async (args) => { globalThis.__directiveTestUpload = args; return { id: "upload", url: "https://example.test/upload", status: "waiting" }; } } }; }', shortCircuit: true };
   if (specifier.startsWith(".") && context.parentURL?.includes("/convex/")) {
     for (const ext of [".ts", ".js"]) {
       const url = new URL(specifier + ext, context.parentURL);

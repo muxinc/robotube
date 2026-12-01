@@ -4,7 +4,7 @@ import { registerHooks } from "node:module";
 import { after, test } from "node:test";
 import { URL } from "node:url";
 import { getFunctionName } from "convex/server";
-import { Assets } from "@mux/mux-node/resources/video/assets";
+import { Assets } from "@mux/ts/resources/video/assets";
 
 const hooks = registerHooks({ resolve(specifier, context, next) {
   if (specifier.startsWith(".") && (context.parentURL?.includes("/convex/") || context.parentURL?.includes("/lib/"))) {
